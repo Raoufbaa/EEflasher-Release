@@ -1,10 +1,10 @@
 {
   "DownloadUrl": "https://github.com/Raoufbaa/EEflasher-Release/releases/latest",
-  "ReleaseNotes": "v1.0.76: Add Printer Waste Pad Counter Reset (Epson & Canon)\n\n- Added Printer Waste Reset tab inside Firmware Tools with automatic USB/LAN printer detection\n- Added Epson waste pad counter inspection, EEPROM backup, reset, read-back verification, and backup restore\n- Added Canon MegaTank G6000-series Service Mode detection, live keyword handshake, and 5B00 absorber reset\n- Integrated Activity Log, safety confirmation gates, and power-cycle commit guidance matching EEFlasher theme",
+  "ReleaseNotes": "fixed I2C Bug issue",
   "SupportedVersions": [
+    "1.0.77",
     "1.0.76",
-    "1.0.75",
-    "1.0.74"
+    "1.0.75"
   ],
   "AppDisabled": false,
   "AppDisabledMessage": ""
