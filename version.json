@@ -1,10 +1,10 @@
 {
   "DownloadUrl": "https://github.com/Raoufbaa/EEflasher-Release/releases/latest",
-  "ReleaseNotes": "Overhaul DediProg support with native WinUSB, SF-Studio protocol fixes, and tests (v1.0.78)",
+  "ReleaseNotes": "feat: add printer reset and waste pad counter tools for Epson and Canon devices",
   "SupportedVersions": [
+    "1.0.79",
     "1.0.78",
-    "1.0.77",
-    "1.0.76"
+    "1.0.77"
   ],
   "AppDisabled": false,
   "AppDisabledMessage": ""
